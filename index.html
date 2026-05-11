@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bear Hunter Game</title>
+</head>
+
+<body>
+    <p id="demo">Replace this content with the calculated sum</p>
+    <p id="results">Game results will go here</p>
+    <script>
+     let uname = prompt('Welcome to Bear,Hunter,Ninja! Please provide your name to begin: ');
+     let amessage = `You have entered: ${uname}`;
+     alert(`Welcome player ${uname}! let's play!`);
+     let playerChoice = prompt(`Pick your role: Bear, Hunter, or Ninja`);
+     let computerChoice ="Bear";
+    
+     document.getElementById('results').innerHTML =
+    `${uname}, You picked ${playerChoice}!<br><br>
+     The computer picked ${computerChoice}!`;
+     document.getElementById("demo").innerHTML = 
+    console.log(`${uname}, You picked ${playerChoice}!`);
+    console.log(`The computer picked ${computerChoice}!`); 
+    alert(8 + 3); 
+   
+
+    </script>
+
+
+</body>
+</html>
